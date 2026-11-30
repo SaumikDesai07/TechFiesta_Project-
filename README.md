@@ -1,4 +1,3 @@
-# SIH_Project_Agrisetu-
-First repository 
+# TechFiesta_Project-
 <br>
 Author - Saumik Desai 
